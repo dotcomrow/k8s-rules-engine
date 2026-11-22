@@ -800,7 +800,7 @@ metadata:
     teleport.dev/name: "drools-workbench"
     teleport.dev/protocol: "http"
     teleport.dev/public-addr: "workbench-drools.teleport.app.suncoast.systems"
-    teleport.dev/description: "KIE Workbench - Business rules authoring and management interface"
+    teleport.dev/description: "KIE Workbench - GitOps-managed operational view; authoring is disabled by policy"
     teleport.dev/port: "8080"
   labels:
     app.kubernetes.io/name: kie-workbench

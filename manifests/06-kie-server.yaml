@@ -1263,6 +1263,8 @@ metadata:
   namespace: drools
   labels:
     app: kie-server
+    # The workload-specific VPA owns KIE requests instead of the namespace default.
+    platform.suncoast.systems/vpa-exclude: "true"
   annotations:
     reloader.stakater.com/auto: "true"
     argocd.argoproj.io/sync-wave: "4"

@@ -27,3 +27,13 @@ or work-item state may be introduced into this deployment. When a concrete
 workflow requires those capabilities, create a separately named KIE deployment
 with its own durable external PostgreSQL database, server IDs, routes, backup,
 and recovery tests. Do not convert this shared rules tier in place.
+
+## License
+
+Copyright (c) 2025 Dotcom Row
+
+Original work in this repository is licensed under the
+[GNU Affero General Public License, version 3 only](LICENSE) (`AGPL-3.0-only`).
+Third-party materials and files with separate license notices retain their own terms.
+
+Earlier versions distributed under the MIT License remain available under those terms.
